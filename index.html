@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+  <head>
+    <title>E-Commerce Web App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🛒 E-Commerce Store</h1>
+
+      <div class="login">
+        <input type="text" id="username" placeholder="Enter Username" />
+
+        <select id="role">
+          <option>User</option>
+          <option>Admin</option>
+        </select>
+
+        <button onclick="login()">Login</button>
+
+        <button onclick="darkMode()">🌙 Dark Mode</button>
+      </div>
+
+      <h3 id="welcome"></h3>
+
+      <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Product..."
+        onkeyup="searchProduct()"
+      />
+
+      <h2>🛒 Cart: <span id="count">0</span></h2>
+    </header>
+
+    <h2>Products</h2>
+
+    <div class="container">
+      <div class="card product">
+        <h3>💻 Laptop</h3>
+        <p>₹50000</p>
+        <button onclick="addToCart('Laptop', 50000)">Add to Cart</button>
+      </div>
+
+      <div class="card product">
+        <h3>📱 Mobile</h3>
+        <p>₹20000</p>
+        <button onclick="addToCart('Mobile', 20000)">Add to Cart</button>
+      </div>
+
+      <div class="card product">
+        <h3>🎧 Headphones</h3>
+        <p>₹3000</p>
+        <button onclick="addToCart('Headphones', 3000)">Add to Cart</button>
+      </div>
+
+      <div class="card product">
+        <h3>⌚ Smart Watch</h3>
+        <p>₹5000</p>
+        <button onclick="addToCart('Smart Watch', 5000)">Add to Cart</button>
+      </div>
+    </div>
+
+    <h2>Cart Items</h2>
+
+    <ul id="cart"></ul>
+
+    <h2>Total Amount : ₹<span id="total">0</span></h2>
+
+    <button class="checkout" onclick="checkout()">Checkout</button>
+
+    <h2 id="status"></h2>
+
+    <h2>📜 Order History</h2>
+    <ul id="history"></ul>
+
+    <script src="script.js"></script>
+  </body>
+</html>
